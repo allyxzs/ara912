@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#f7f1e3"/>
+<text x="410" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#3a2c18">ARA 912 — pontuação ponderada das decisões da demo</text>
+<text x="410" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#6b5836">regras explícitas declaradas; limites duros e vetos não são compensáveis</text>
+<line x1="410" y1="76" x2="410" y2="316" stroke="#3a2c18" stroke-width="2"/>
+<rect x="410" y="92" width="177" height="26" fill="#2e7d4f"/>
+<text x="410" y="86" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#3a2c18">Exportar dados do usuário em formato aberto</text>
+<text x="595" y="110" text-anchor="start" font-family="Georgia,serif" font-size="14" fill="#3a2c18">+34 · aprovado</text>
+<rect x="217" y="150" width="193" height="26" fill="#b03a2e"/>
+<text x="410" y="144" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#3a2c18">Rastrear localização para anúncios sem avis…</text>
+<text x="209" y="168" text-anchor="end" font-family="Georgia,serif" font-size="14" fill="#3a2c18">-37 · reprovado</text>
+<rect x="410" y="208" width="57" height="26" fill="#c98a1b"/>
+<text x="410" y="202" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#3a2c18">Moderação automática com revisão humana em …</text>
+<text x="475" y="226" text-anchor="start" font-family="Georgia,serif" font-size="14" fill="#3a2c18">+11 · revisar-humano</text>
+<rect x="410" y="266" width="78" height="26" fill="#7ba23f"/>
+<text x="410" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#3a2c18">Aviso de manutenção com 7 dias de antecedên…</text>
+<text x="496" y="284" text-anchor="start" font-family="Georgia,serif" font-size="14" fill="#3a2c18">+15 · aprovado-com-ressalvas</text>
+<text x="410" y="344" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#6b5836">máximo possível: 65 · zona −5..+5 ou conflito forte → revisar-humano</text>
+</svg>

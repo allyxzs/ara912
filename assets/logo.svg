@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#f7f1e3"/>
+  <line x1="34" y1="66" x2="206" y2="50" stroke="#9a7830" stroke-width="8" stroke-linecap="round"/>
+  <rect x="113" y="58" width="14" height="118" rx="6" fill="#b98f36"/>
+  <circle cx="120" cy="58" r="15" fill="#d9b45c" stroke="#8a6a2f" stroke-width="3"/>
+  <path d="M34 66 L12 118 M34 66 L56 118" stroke="#7a6228" stroke-width="3"/>
+  <ellipse cx="34" cy="126" rx="34" ry="13" fill="#d9b45c" stroke="#8a6a2f" stroke-width="3"/>
+  <path d="M206 50 L184 102 M206 50 L228 102" stroke="#7a6228" stroke-width="3"/>
+  <ellipse cx="206" cy="110" rx="34" ry="13" fill="#d9b45c" stroke="#8a6a2f" stroke-width="3"/>
+  <rect x="58" y="176" width="124" height="26" rx="7" fill="#5d3c20"/>
+  <text x="120" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#3a2c18">ARA 912</text>
+</svg>
